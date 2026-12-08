@@ -1,0 +1,9 @@
+# Personal data created when the bot runs
+songs_db.json
+results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
